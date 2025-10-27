@@ -3,7 +3,7 @@ import { validateSession, logSecurityEvent, sanitizeInput } from './security.js'
 
 // Crear instancia segura de axios
 const secureAxios = axios.create({
-  baseURL: 'http://localhost:5001/api',
+  baseURL: 'https://donacionesbackendpsiii.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
   },

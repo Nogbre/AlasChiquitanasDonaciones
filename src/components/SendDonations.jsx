@@ -220,7 +220,7 @@ function PaqueteFormModal({
       // POST externo tras aceptar el pedido de ayuda (primer POST)
       if (ciUsuario && idDonacion) {
         try {
-          const url = `http://localhost:3001/donaciones/armado/${idDonacion}`;
+          const url = `https://donacionesbackendpsiii.onrender.com/donaciones/armado/${idDonacion}`;
           console.log('[POST EXTERNO] Enviando a:', url);
           console.log('[POST EXTERNO] Payload:', { ciUsuario });
           console.log(`[DEBUG] Enviando POST externo a: ${url} con ciUsuario: ${ciUsuario}`);

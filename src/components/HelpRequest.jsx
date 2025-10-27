@@ -82,7 +82,7 @@ const HelpRequest = () => {
 
   const fetchSolicitudesExternas = async () => {
     try {
-      const res = await fetch('http://localhost:3001/api/solicitudes/aprobadas/almacen');
+      const res = await fetch('https://donacionesbackendpsiii.onrender.com/api/solicitudes/aprobadas/almacen');
       const data = await res.json();
       setPedidos(data);
     } catch (err) {
@@ -110,7 +110,7 @@ const HelpRequest = () => {
 
   const fetchPaquetes = async () => {
     try {
-      const res = await fetch('http://localhost:5001/api/paquetes');
+      const res = await fetch('https://donacionesbackendpsiii.onrender.com/api/paquetes');
       const data = await res.json();
       setPaquetesProceso(data);
     } catch (err) {
